@@ -74,7 +74,7 @@ export default async function Page({ params }: PageProps) {
       value: "Prstenje",
     },
     {
-      text: "grof-special-edition",
+      text: "grofs-special-edition",
       value: "Grof's Special Edition",
     },
   ];

@@ -11,7 +11,7 @@ export const metadata = {
     title: "Grof's Jewelry | Nakit od Papira",
     description:
       "Otkrijte Grof's Jewelry – unikatni nakit od papira, uključujući naušnice, broševe, prstenje i ogrlice.",
-    url: "https://grof-s-Jewelry.vercel.app/kategorije/nakit-od-papira",
+    url: "https://grofsjewelry.com/kategorije/nakit-od-papira",
     siteName: "Grof's Jewelry",
     images: [
       {
@@ -40,7 +40,7 @@ const page = async () => {
     { text: "Broševi", slug: "brosevi" },
     { text: "Prstenje", slug: "prstenje" },
     { text: "Ogrlice", slug: "ogrlice" },
-    { text: "Grof's special edition", slug: "grof-special-edition" },
+    { text: "Grof's special edition", slug: "grofs-special-edition" },
   ];
 
   const subcategoriesWithProducts = await Promise.all(
