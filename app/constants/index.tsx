@@ -97,6 +97,7 @@ export const categories = [
   { text: "Grof's Corporate Collection", slug: "grofs-corporate-collection" },
   { text: "Pakiranje Poklona", slug: "pakiranje-poklona" },
   { text: "Unikatni Pokloni", slug: "unikatni-pokloni" },
+  { text: "Grof's pisma", slug: "grofs-pisma" },
 ];
 
 export const infoLinks = [
