@@ -78,6 +78,16 @@ export const links = [
       { text: "Korporativni gift boxes", slug: "korporativni-gift-boxes" },
     ],
   },
+  {
+    text: "Grof's pisma",
+    slug: "grofs-pisma",
+    links: [
+      {
+        text: "Siječanjska pisma",
+        slug: "sijecanska-pisma",
+      },
+    ],
+  },
 ];
 
 export const categories = [

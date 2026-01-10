@@ -3,7 +3,7 @@ import { useCartStore } from "@/store/cartStore";
 import { ChevronDown, ShoppingCart, Menu, X, Gift, Hammer } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import CartModal from "./CartModal";
 import { useGiftStore } from "@/store/giftStore";
 import GiftModal from "./GiftModal";
