@@ -84,7 +84,7 @@ export const links = [
     links: [
       {
         text: "Siječanjska pisma",
-        slug: "sijecanska-pisma",
+        slug: "sijecanjska-pisma",
       },
     ],
   },

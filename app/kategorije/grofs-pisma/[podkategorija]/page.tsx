@@ -63,7 +63,7 @@ export default async function Page({ params }: PageProps) {
 
   const subcatNames = [
     {
-      text: "sijecanska-pisma",
+      text: "sijecanjska-pisma",
       value: "Siječanjska Pisma",
     },
   ];
