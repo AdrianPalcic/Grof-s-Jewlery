@@ -8,6 +8,7 @@ import BuildGift from "./compontents/BuildGift";
 import CTA from "./compontents/CTA";
 import { getAllCollections } from "@/lib/shopify/collections";
 import { getCollectionProducts } from "@/lib/shopify/collectionProducts";
+import NewStuff from "./compontents/NewStuff";
 
 // ✅ SEO Metadata za Home stranicu
 export const metadata = {
@@ -59,6 +60,7 @@ export default async function Home() {
         ))}
       <OnamaHome />
       <Bestsellers products={fiveProducts} />
+      {/* <NewStuff /> */}
       <Categories />
       <Reviews />
       <BuildGift />
