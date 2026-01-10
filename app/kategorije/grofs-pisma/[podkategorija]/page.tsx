@@ -5,6 +5,18 @@ import { getProductsByTagPaginated } from "@/lib/shopify/getProductsPaginated";
 import ProductList from "../../components/ProductList";
 import CTA from "../../components/CTA";
 
+const subcatNames = [
+  {
+    text: "sijecanjska-pisma",
+    value: "Siječanjska Pisma",
+  },
+];
+export async function generateStaticParams() {
+  return subcatNames.map((name) => ({
+    podkategorija: name.text,
+  }));
+}
+
 type PageProps = {
   params: Promise<{ podkategorija: string }>;
 };
@@ -15,13 +27,6 @@ export async function generateMetadata({
   params: Promise<{ podkategorija: string }>;
 }) {
   const { podkategorija } = await params;
-
-  const subcatNames = [
-    {
-      text: "sijecanjska-pisma",
-      value: "Siječanjska Pisma",
-    },
-  ];
 
   const formatName = (slug: string) => {
     const current = subcatNames.find((name) => name.text === slug);

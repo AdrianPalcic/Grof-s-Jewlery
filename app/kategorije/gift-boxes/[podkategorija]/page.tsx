@@ -6,6 +6,14 @@ import { getProductsByTagPaginated } from "@/lib/shopify/getProductsPaginated";
 import ProductList from "../../components/ProductList";
 import CTA from "../../components/CTA";
 
+export async function generateStaticParams() {
+  return [
+    { podkategorija: "zimski-gift-boxevi" },
+    { podkategorija: "jesenski-gift-boxevi" },
+    { podkategorija: "bozicni-gift-boxevi" },
+  ];
+}
+
 type PageProps = {
   params: Promise<{ podkategorija: string }>;
 };

@@ -5,6 +5,47 @@ import { getProductsByTagPaginated } from "@/lib/shopify/getProductsPaginated";
 import ProductList from "../../components/ProductList";
 import CTA from "../../components/CTA";
 
+const subcatNames = [
+  {
+    text: "okviri-za-slike",
+    value: "Okviri za Slike",
+  },
+  {
+    text: "dekorativne-vaze-i-teglice",
+    value: "Dekorativne Vaze i Teglice",
+  },
+  {
+    text: "dekorativne-slikarska-platna",
+    value: "Dekorativna Slikarska Platna",
+  },
+  {
+    text: "dekoracije-za-dom",
+    value: "Dekoracije za Dom",
+  },
+  {
+    text: "magneti",
+    value: "Magneti",
+  },
+  {
+    text: "drvene-skrinjice",
+    value: "Drvene Škrinjice",
+  },
+  {
+    text: "notesi",
+    value: "Notesi",
+  },
+  {
+    text: "knjizne-oznake",
+    value: "Knjižne oznake",
+  },
+];
+
+export async function generateStaticParams() {
+  return subcatNames.map((name) => ({
+    podkategorija: name.text,
+  }));
+}
+
 type PageProps = {
   params: Promise<{ podkategorija: string }>;
 };

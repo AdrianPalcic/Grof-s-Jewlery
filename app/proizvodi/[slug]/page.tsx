@@ -5,6 +5,8 @@ import ItemImages from "@/app/compontents/ItemImages";
 
 import { Metadata } from "next";
 
+export async function generateStaticParams() {}
+
 type PageProps = {
   params?: Promise<{ slug: string }>;
   searchParams?: Promise<unknown>;

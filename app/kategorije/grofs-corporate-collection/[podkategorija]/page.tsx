@@ -5,6 +5,46 @@ import ButtonMain from "@/app/compontents/ButtonMain";
 import { getProductsByTagPaginated } from "@/lib/shopify/getProductsPaginated";
 import ProductList from "../../components/ProductList";
 import CTA from "../../components/CTA";
+const subcatNames = [
+  {
+    text: "unique-business-kartice",
+    value: "Unique Business Kartice",
+  },
+  {
+    text: "thank-you-kartice",
+    value: "Thank You Kartice",
+  },
+  {
+    text: "pozivnice-i-zahvalnice",
+    value: "Pozivnice I Zahvalnice",
+  },
+  {
+    text: "kutije-za-proizvode",
+    value: "Kutije Za Proizvode",
+  },
+  {
+    text: "vrecice-za-proizvode",
+    value: "Vrečice Za Proizvode",
+  },
+  {
+    text: "dekoriranje-pakirne-ambalaze",
+    value: "Dekoriranje Pakirne Ambalaže",
+  },
+  {
+    text: "znak-paznje-za-goste",
+    value: "Znak Paznje Za Goste",
+  },
+  {
+    text: "korporativni-gift-boxes",
+    value: "Korporativni Gift Boxes",
+  },
+];
+
+export async function generateStaticParams() {
+  return subcatNames.map((name) => ({
+    podkategorija: name.text,
+  }));
+}
 
 type PageProps = {
   params: Promise<{ podkategorija: string }>;
@@ -16,41 +56,6 @@ export async function generateMetadata({
   params: Promise<{ podkategorija: string }>;
 }) {
   const { podkategorija } = await params;
-
-  const subcatNames = [
-    {
-      text: "unique-business-kartice",
-      value: "Unique Business Kartice",
-    },
-    {
-      text: "thank-you-kartice",
-      value: "Thank You Kartice",
-    },
-    {
-      text: "pozivnice-i-zahvalnice",
-      value: "Pozivnice I Zahvalnice",
-    },
-    {
-      text: "kutije-za-proizvode",
-      value: "Kutije Za Proizvode",
-    },
-    {
-      text: "vrecice-za-proizvode",
-      value: "Vrečice Za Proizvode",
-    },
-    {
-      text: "dekoriranje-pakirne-ambalaze",
-      value: "Dekoriranje Pakirne Ambalaže",
-    },
-    {
-      text: "znak-paznje-za-goste",
-      value: "Znak Paznje Za Goste",
-    },
-    {
-      text: "korporativni-gift-boxes",
-      value: "Korporativni Gift Boxes",
-    },
-  ];
 
   const formatName = (slug: string) => {
     const current = subcatNames.find((name) => name.text === slug);

@@ -6,6 +6,13 @@ import { getAllCollections } from "@/lib/shopify/collections";
 import { Image } from "@/types/types";
 import { Hero } from "./components/Hero";
 
+export async function generateStaticParams() {
+  const collections = await getAllCollections(10);
+  return collections.map((collection) => ({
+    kolekcija: collection.handle,
+  }));
+}
+
 type PageProps = {
   params: Promise<{ kolekcija: string }>;
 };

@@ -5,6 +5,14 @@ import { getProductsByTagPaginated } from "@/lib/shopify/getProductsPaginated";
 import ProductList from "../../components/ProductList";
 import CTA from "../../components/CTA";
 
+export async function generateStaticParams() {
+  return [
+    { podkategorija: "cestitke" },
+    { podkategorija: "zahvalnice" },
+    { podkategorija: "dekoracije-kutija-i-vrecica" },
+  ];
+}
+
 type PageProps = {
   params: Promise<{ podkategorija: string }>;
 };

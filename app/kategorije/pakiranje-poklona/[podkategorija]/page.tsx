@@ -6,6 +6,23 @@ import { getProductsByTagPaginated } from "@/lib/shopify/getProductsPaginated";
 import ProductList from "../../components/ProductList";
 import CTA from "../../components/CTA";
 
+const subcatNames = [
+  {
+    text: "kutije-za-poklone",
+    value: "Kutije za poklone",
+  },
+  {
+    text: "vrecice-za-poklone",
+    value: "Vrečice za poklone",
+  },
+];
+
+export async function generateStaticParams() {
+  return subcatNames.map((name) => ({
+    podkategorija: name.text,
+  }));
+}
+
 type PageProps = {
   params: Promise<{ podkategorija: string }>;
 };
