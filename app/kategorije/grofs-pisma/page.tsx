@@ -1,0 +1,67 @@
+import React from "react";
+import SubcategorySection from "../components/SubcategorySection";
+import { Product } from "@/types/types";
+import { getProductsByTag } from "@/lib/shopify/productsByTag";
+
+export const metadata = {
+  title: "Grof's Jewelry |Grof's Pisma",
+  description:
+    "Otkrijte dodatke za poklone u Grof's Jewelry webshopu – čestitke, zahvalnice i dekoracije kutija i vrečica.",
+  openGraph: {
+    title: "Grof's Jewelry |Grof's Pisma",
+    description:
+      "Otkrijte dodatke za poklone u Grof's Jewelry webshopu – čestitke, zahvalnice i dekoracije kutija i vrečica.",
+    url: "https://grofsjewelry.com/kategorije/grofs-pisma",
+    siteName: "Grof's Jewelry",
+    images: [
+      {
+        url: "/hero-home.png",
+        width: 1200,
+        height: 630,
+      },
+    ],
+    locale: "hr_HR",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Grof's Jewelry |Grof's Pisma",
+    description:
+      "Otkrijte dodatke za poklone u Grof's Jewelry webshopu – čestitke, zahvalnice i dekoracije kutija i vrečica.",
+    images: ["/hero-home.png"],
+  },
+};
+
+const page = async () => {
+  const categorySlug = "grofs-pisma";
+
+  const subCategories = [
+    { text: "Siječanjska pisma", slug: "sijecanjska-pisma" },
+  ];
+
+  const subcategoriesWithProducts = await Promise.all(
+    subCategories.map(async (subcategory) => {
+      const products: Product[] = await getProductsByTag(5, subcategory.slug);
+      return { ...subcategory, products };
+    })
+  );
+
+  return (
+    <main className="mx-auto mt-10 mb-20 px-4 sm:px-10">
+      <h1 className="text-3xl sm:text-5xl mb-10">
+        Grof&apos;s <span className="acc">Pisma</span>
+      </h1>
+      {subcategoriesWithProducts.map((subcategory) => (
+        <SubcategorySection
+          key={subcategory.slug}
+          text={subcategory.text}
+          slug={subcategory.slug}
+          category={categorySlug}
+          products={subcategory.products}
+        />
+      ))}
+    </main>
+  );
+};
+
+export default page;
