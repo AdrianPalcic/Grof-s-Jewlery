@@ -60,7 +60,7 @@ export default async function Home() {
         ))}
       <OnamaHome />
       <Bestsellers products={fiveProducts} />
-      {/* <NewStuff /> */}
+      <NewStuff />
       <Categories />
       <Reviews />
       <BuildGift />

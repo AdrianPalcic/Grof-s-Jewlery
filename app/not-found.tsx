@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ButtonMain from "./compontents/ButtonMain";
 
 export default function NotFound() {
@@ -9,7 +10,9 @@ export default function NotFound() {
       <p className="pb-5 text-center">
         Ova stranica nije pronađena ili je izbrisana
       </p>
-      <ButtonMain text="Povratak na Naslovnu" />
+      <Link href="/">
+        <ButtonMain text="Povratak na Naslovnu" />
+      </Link>
     </div>
   );
 }
