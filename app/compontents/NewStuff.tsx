@@ -47,7 +47,22 @@ const NewStuff = () => {
           doputovalo do vas do kraja mjeseca..."
         </p>
         <p className="text-xl text-black mt-4">Spread love and light</p>
-        <h2 className="text-xl text-black mb-4">Grof&apos;s Jewelry</h2>
+        <a
+          href="https://www.instagram.com/grof_s_jewelry_unique_gifts/"
+          className="w-fit group"
+        >
+          <h2 className="text-xl text-black mt-4 transition-colors duration-300 group-hover:text-secondaryColor">
+            Grof&apos;s Jewelry,{" "}
+          </h2>
+        </a>
+        <a
+          className="w-fit group"
+          href="https://www.instagram.com/grofs_letters/"
+        >
+          <h2 className="text-xl text-black mb-4 transition-colors duration-300 group-hover:text-secondaryColor">
+            Grof&apos;s Letters
+          </h2>
+        </a>
         <Link className="w-fit" href="/kategorije/grofs-pisma">
           <button className="btn ">Grof&apos;s Pisma</button>
         </Link>

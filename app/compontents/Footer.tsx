@@ -53,17 +53,23 @@ const Footer = () => {
           <h3 className="uppercase text-lg font-semibold mb-2">
             Zapratite nas
           </h3>
-          <div className="flex gap-2 items-center mt-2">
-            <Link
+          <div className=" mt-2">
+            <a
               href="https://www.instagram.com/grof_s_jewelry_unique_gifts/"
-              className="group"
-              target="_blank"
+              className="w-fit group"
             >
-              <Instagram
-                color="#5A5A5A"
-                className="group-hover:text-secondaryColor"
-              />
-            </Link>
+              <h2 className=" text-black mt-4 transition-colors duration-300 group-hover:text-secondaryColor">
+                Grof&apos;s Jewelry,{" "}
+              </h2>
+            </a>
+            <a
+              className="w-fit group"
+              href="https://www.instagram.com/grofs_letters/"
+            >
+              <h2 className=" text-black mb-4 transition-colors duration-300 group-hover:text-secondaryColor">
+                Grof&apos;s Letters
+              </h2>
+            </a>
           </div>
         </div>
         <div className="flex-1 min-w-[250px]">
